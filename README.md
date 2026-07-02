@@ -21,6 +21,28 @@ A comprehensive simulation and analysis framework for a cyclic universe model wh
 | **LISA prediction** | ~6,000 PBH mergers detectable in 4.5 years | Our PBH accumulation model |
 | **NANOGrav** | GW background consistent with PBH mergers | NANOGrav 15-year data |
 
+## Figures
+
+### CMB Power Spectrum: Bounce Model vs Planck 2018
+![CMB Spectrum](docs/fig1_cmb_spectrum.png)
+The ekpyrotic bounce model with ε = 57 (n_s = 0.9649) produces a CMB temperature power spectrum that matches Planck 2018 data across all angular scales.
+
+### Model Comparison Against Cosmological Data
+![Model Comparison](docs/fig2_model_comparison.png)
+Nine cosmological models scored against all available data (CMB, H₀, JWST, LIGO, B-modes, parameter economy). Cyclic bounce + PBH scores 9/10.
+
+### PBH Accumulation Across Cycles
+![PBH Accumulation](docs/fig3_pbh_accumulation.png)
+Each cycle produces ~100 new primordial black holes from collapsing structures. After ~1,000 cycles, the accumulated PBH mass exceeds 10⁶ M☉.
+
+### LISA Detection Rate Prediction
+![LISA Prediction](docs/fig4_lisa_prediction.png)
+Our model predicts ~6,000 intermediate-mass PBH mergers detectable by LISA in its nominal 4.5-year mission — 100-1,000× more than standard astrophysical IMBH predictions.
+
+### Spectral Index vs Planck Constraint
+![Spectral Index](docs/fig5_spectral_index.png)
+The ekpyrotic spectral index n_s = 1 - 2/ε matches Planck 2018 at ε = 57. Values of ε between 50 and 65 are consistent at the 1-2σ level.
+
 ## Repository Structure
 
 ```
@@ -154,5 +176,5 @@ MIT License — see LICENSE file for details.
 If you use this work, please cite:
 ```
 bigBang: A Cyclic PBH Model for the Origin of the Universe
-https://github.com/[username]/bigBang
+https://github.com/subBoomer/bigBang
 ```
