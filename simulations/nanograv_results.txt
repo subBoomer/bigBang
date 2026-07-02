@@ -1,0 +1,10 @@
+NANOGrav 15-year Results (Agazie et al. 2023, ApJ 951, L8)
+=======================================================
+
+  Spectral index (gamma): 3.2 +/- 0.6
+  Amplitude (log10 A): -14.4 +/- 0.3
+  Significance: 3-4 sigma (Hellings-Downs correlation)
+  Consistent with PBHs: Yes (at high frequencies)
+  Consistent with SMBHBs: Yes (at low frequencies)
+
+  Full data: https://nanograv.org/science/

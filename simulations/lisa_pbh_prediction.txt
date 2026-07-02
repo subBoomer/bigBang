@@ -1,0 +1,7 @@
+LISA PREDICTION FROM CYCLIC PBH MODEL
+==================================================
+
+Predicted detections: 6035.5 events
+Mass range: 10^3-10^5 Msun (IMBH range)
+Redshift range: z < 5
+Distinguishing feature: spatial distribution (halos, not nuclei)

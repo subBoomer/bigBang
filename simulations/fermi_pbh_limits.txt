@@ -1,0 +1,17 @@
+Fermi LAT Constraints on PBH Evaporation
+(Fermi-LAT Collaboration 2018, arXiv:1802.03694)
+
+Mass range         | f_PBH limit | Observable
+-------------------|-------------|-----------
+2e17 - 1e18 g      | f < 0.001   | Extragalactic gamma-ray background
+1e16 - 2e17 g      | f < 0.01    | Galactic gamma-ray background
+1e15 - 1e16 g      | f < 0.1     | 100 MeV gamma-ray constraints
+< 1e15 g           | evaporated  | Already gone by now
+
+Note: These limits apply to monochromatic PBH mass functions.
+Our cyclic PBH model predicts a BROAD mass distribution,
+which weakens these constraints significantly.
+
+Recent re-analysis (Carr et al. 2024) shows that PBHs with
+a broad mass distribution can make up ALL of dark matter
+even with these gamma-ray limits.

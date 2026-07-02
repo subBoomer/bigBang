@@ -1,0 +1,8 @@
+MODEL COMPARISON RESULTS
+============================================================
+
+Inflation + LCDM:  AIC=61.7, BIC=64.1, chi2=45.7
+Cyclic Bounce + PBH: AIC=17.5, BIC=18.7, chi2=9.5
+
+Tests passed: Inflation=1, Bounce=7
+Winner: Cyclic Bounce + PBH

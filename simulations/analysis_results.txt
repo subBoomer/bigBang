@@ -1,0 +1,93 @@
+LQC + EKPYROTIC ANALYSIS RESULTS
+=================================================================
+
+Config: Config 1: eps=20, V0=1e-03
+  label: Config 1: eps=20, V0=1e-03
+  epsilon: 20
+  V0: 0.001
+  t_bounce: -1187.8117553507
+  a_min: 0.46350160665119033
+  rho_max: 1.0000003113126565
+  rho_bounce: 0.41000012763818916
+  phi_bounce: -2.1455132632231626
+  H_pre: -0.020016760445369486
+  H_post: -0.017805965838658542
+  w_avg: 6.109541340802343
+  n_s_analytic: 0.9
+  r_analytic: 0.0010000000000000002
+  T_reheat_GeV: 4.010229570616448e+18
+  solver_success: True
+  nfev: 506
+
+Config: Config 2: eps=50, V0=1e-03
+  label: Config 2: eps=50, V0=1e-03
+  epsilon: 50
+  V0: 0.001
+  t_bounce: -1190.7671390226244
+  a_min: 0.4754272655248349
+  rho_max: 1.0000000125723643
+  rho_bounce: 0.4100000051546693
+  phi_bounce: -2.48181665059301
+  H_pre: -0.04484161501979168
+  H_post: -0.009932227311636638
+  w_avg: 1.322349827832814
+  n_s_analytic: 0.96
+  r_analytic: 0.06309573444801932
+  T_reheat_GeV: 4.0102292711122186e+18
+  solver_success: True
+  nfev: 458
+
+Config: Config 3: eps=100, V0=1e-03
+  label: Config 3: eps=100, V0=1e-03
+  epsilon: 100
+  V0: 0.001
+  t_bounce: -1191.1532157259971
+  a_min: 0.47743945781470876
+  rho_max: 1.0000001371720826
+  rho_bounce: 0.41000005624055386
+  phi_bounce: -2.5333083824333205
+  H_pre: -0.0471266491536101
+  H_post: -0.013306354510888626
+  w_avg: 1.2039224082032436
+  n_s_analytic: 0.98
+  r_analytic: 0.251188643150958
+  T_reheat_GeV: 4.010229396030571e+18
+  solver_success: True
+  nfev: 446
+
+Config: Config 4: eps=20, V0=1e-02
+  label: Config 4: eps=20, V0=1e-02
+  epsilon: 20
+  V0: 0.01
+  t_bounce: -1198.4881603249387
+  a_min: 0.8016116913222432
+  rho_max: 1.0000002154157916
+  rho_bounce: 0.4100000883204746
+  phi_bounce: -3.9002637630146957
+  H_pre: -0.16622029711812553
+  H_post: -0.0022669482611863347
+  w_avg: 1.3431739936488654
+  n_s_analytic: 0.9
+  r_analytic: 0.0010000000000000002
+  T_reheat_GeV: 4.0102294744743634e+18
+  solver_success: True
+  nfev: 326
+
+Config: Config 5: eps=15, V0=1e-02
+  label: Config 5: eps=15, V0=1e-02
+  epsilon: 15
+  V0: 0.01
+  t_bounce: -1196.1633408736318
+  a_min: 0.6604500723356554
+  rho_max: 1.000000318970292
+  rho_bounce: 0.4100001307778197
+  phi_bounce: -2.0855854407928853
+  H_pre: -0.05211539068872704
+  H_post: -0.00799832422820026
+  w_avg: 5.524072506039701
+  n_s_analytic: 0.8666666666666667
+  r_analytic: 0.00010000000000000009
+  T_reheat_GeV: 4.0102295782936643e+18
+  solver_success: True
+  nfev: 410
+

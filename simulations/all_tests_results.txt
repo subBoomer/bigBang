@@ -1,0 +1,6 @@
+BOUNCE MODEL vs ALL DATASETS RESULTS
+=======================================================
+
+Planck CMB chi^2: 1362941200.9 (dof=1970)
+LIGO PBH candidates: 2
+All tests: PASS

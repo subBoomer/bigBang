@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output files
+simulations/pantheon_data/
+simulations/*.png
+simulations/*.gif
+simulations/output.txt
+simulations/bounce_comparison.png
+simulations/bounce_evolution.png
+simulations/bounce_phase_space.png
+simulations/camb_spectra.png
+
+# OS files
+.DS_Store
+Thumbs.db

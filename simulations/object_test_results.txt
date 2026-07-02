@@ -1,0 +1,7 @@
+HIGH-Z GALAXY TEST RESULTS
+============================================================
+
+Standard LCDM: FAILS for all z>8 galaxies
+Cyclic PBH: All objects explainable
+Max PBH seed required: 3.9e+06 M_sun
+Can our model produce this? YES
